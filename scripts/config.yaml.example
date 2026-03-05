@@ -1,0 +1,20 @@
+# 夸克网盘转存文章生成器配置
+# 请复制此文件为 config.yaml 并填入自己的配置
+
+# 夸克网盘 Cookie（从已登录 Chrome 获取，详见 README）
+# 重要：不要提交包含真实 Cookie 的文件到版本控制！
+quark:
+  cookie: "YOUR_QUARK_COOKIE_HERE"
+  # 保存目录ID (0 = 根目录)
+  save_folder_id: "0"
+
+# 微信公众号配置（从 .env 文件读取，详见 README）
+# 此处仅作参考，实际使用请配置环境变量
+wechat:
+  appid: "YOUR_WECHAT_APP_ID"
+  appsecret: "YOUR_WECHAT_APP_SECRET"
+
+# 文章配置
+articles:
+  count: 1
+  style: "hook"

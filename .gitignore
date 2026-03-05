@@ -1,0 +1,41 @@
+# 忽略敏感文件
+.env
+.env.*
+*.env
+
+# 夸克网盘 cookies
+**/cookies.txt
+**/config/cookies.txt
+
+# Chrome 用户数据（重要：包含会话信息）
+**/web_browser_data/
+**/web_browser_data_new/
+**/%LOCALAPPDATA%/Google/
+**/Default/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.log
+
+# Python 缓存
+**/__pycache__/
+*.pyc
+*.pyo
+
+# 参考文档截图
+*.png
+*.jpg
+!scripts/*.example.png
+
+# 主题目录
+references/
